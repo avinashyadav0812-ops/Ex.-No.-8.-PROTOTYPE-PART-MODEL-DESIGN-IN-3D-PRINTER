@@ -1,54 +1,67 @@
 # Ex. No.3  - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
 ### DATE: 07.12.2026
-## AIM: 
-### To prototype the given part model design in 3D Printer.
+### AIM:
+To create a physical prototype of the given part model using a 3D printing machine and suitable design software.
 
-## REQUIREMENTS:
-### ●	3D Printer machine.
-### ●	CURA 4.0 Software.
-### ●	Autodesk Fusion 360 Software.
-### ●	System - Windows 7 or higher, 1 GB RAM.
+### REQUIREMENTS:
+1. 3D Printing Machine.
+2. Cura 4.0 Software.
+3. Autodesk Fusion 360 Software.
+4. IdeaMaker or Ultimaker Software.
+5. Computer system with Windows 7 or later.
+6. Minimum 1 GB RAM.
+
 
 ## PROCEDURE:
 
-### Step 1: Electrical Setup
-Ensure that all electrical connections are properly connected and check that the power supply is functioning correctly.
+### AIM:
+To create a physical prototype of the given part model using a 3D printing machine and suitable design software.
 
-### step 2: Install suitable 3D printing software, such as IdeaMaker or Ultimaker Cura. Launch IdeaMaker and choose the Open File option to import the 3D model.
+### REQUIREMENTS:
+1. 3D Printing Machine.
+2. Cura 4.0 Software.
+3. Autodesk Fusion 360 Software.
+4. IdeaMaker or Ultimaker Software.
+5. Computer system with Windows 7 or later.
+6. Minimum 1 GB RAM.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER/assets/113594316/059ab4e7-f3fb-49a9-ba8e-12bdd082abef)
+### PROCEDURE:
 
-###  step 3: Choose the Pan tool and select the required extruder (left or right) for printing. Next, click the Repair option to automatically identify and correct errors in the 3D model.
+1. Initially, inspect the 3D printer and ensure that all electrical connections are properly connected.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER/assets/113594316/835c55fd-6195-4d73-9f5c-4af36f5a4cce)
+2. Install the required 3D printing software, such as IdeaMaker or Ultimaker, on the computer.
 
-### step 4: Use the Move tool to position the model correctly on the build plate. Then, select the Rotate tool to adjust its orientation for better printing and reduced material consumption.
+<img width="1097" height="581" alt="{DA246A56-5546-4181-A1F8-41798EF64460}" src="https://github.com/user-attachments/assets/72de677a-6912-43a4-874c-a240d3d07a3d" />
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER/assets/113594316/8736080c-f421-4dd0-bae8-860df6f3583e)
+3. Launch the installed software and choose the Open File option to import the required 3D model.
 
-### Step 5: Choose the Scale option to adjust the model dimensions according to the available build plate space. After setting the required size, click Start and select the Standard printing option.
-![image](https://github.com/Sellakumar1987/Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER/assets/113594316/98458892-2f68-4de0-bec7-24959ec598fa)
+<img width="1089" height="854" alt="{304FA229-D77D-49F3-95E1-C971DDA15AF6}" src="https://github.com/user-attachments/assets/d3b6ee34-e249-48ac-b991-925f2baaf318" />
 
-### Step 6: Once all the necessary settings are completed, click the Slice option to convert the 3D model into printing instructions. Finally, export and save the generated file in G-code format.
+4. Select the Pan tool to adjust the model view and choose the appropriate extruder for the printing operation.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER/assets/113594316/f4b8b55e-6cb2-46a7-b42c-180bc5e68668)
+5. Use the Repair option to identify and automatically correct errors in the imported model.
 
-![image](https://github.com/Sellakumar1987/Ex.-No.-8.-PROTOTYPE-PART-MODEL-DESIGN-IN-3D-PRINTER/assets/113594316/eafa933a-7e03-4f73-930d-75fb28d48716)
+6. Select the Move tool to position the model appropriately on the printer's build plate.
+<img width="641" height="579" alt="{C87D4F86-7418-4F29-8C1D-1333C32A585A}" src="https://github.com/user-attachments/assets/294a0aba-27ee-4e55-8892-68f77e6d7fe7" />
 
-### Step 7:Starting the 3D Printing Process
-### 1. Turn on the 3D printer using the power switch.
-### 2. Insert the USB drive containing the G-code file into the printer.
-### 3. Make sure the printing bed is clean and free from dust or unwanted materials.
-### 4. Insert the filament into the appropriate extruder.
-### 5. Allow the nozzle and printing bed to reach their required operating temperatures.
-### 6. Ensure that the printer doors are properly closed, if required by the printer model.
-### 7. Navigate to the USB storage, select the saved G-code file, and choose the Print option to begin the printing process.
+7. Choose the Rotate tool to adjust the orientation of the model for proper printing and efficient material usage.
 
-## Output:
+8. Apply the Scale option to modify the dimensions of the model according to the available build plate space.
+
+9. Configure the required printing parameters, including print quality, infill density and other necessary settings.
+
+10. Click the Start option, select the Standard printing mode and generate the required output for 3D printing.
+<img width="895" height="705" alt="{73AD3F02-636A-4E0C-9C64-C5453C61958C}" src="https://github.com/user-attachments/assets/f8da0bcb-f7f8-43f9-b275-4cb93dec7b5f" />
+
+### OUTPUT:
+The given part model is processed using 3D printing software and prepared for the printing operation. The sliced model and its printing structure are displayed in the software.
+
 
 ### Name: Avinash S
 ### Register Number:26016500
 
-## RESULT:
-###   Thus a prototype of the given part model is developed using 3D Printer.
+### RESULT:
+Thus, the given part model was successfully prepared and developed as a physical prototype using the 3D printing process.
+
+
